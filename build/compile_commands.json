@@ -1,0 +1,26 @@
+[
+{
+  "directory": "/Users/kavinmoudgil/aether/build",
+  "command": "/usr/bin/c++  -I/Users/kavinmoudgil/aether/include -std=gnu++17 -arch arm64 -o CMakeFiles/Aether.dir/src/main.cpp.o -c /Users/kavinmoudgil/aether/src/main.cpp",
+  "file": "/Users/kavinmoudgil/aether/src/main.cpp",
+  "output": "CMakeFiles/Aether.dir/src/main.cpp.o"
+},
+{
+  "directory": "/Users/kavinmoudgil/aether/build",
+  "command": "/usr/bin/c++  -I/Users/kavinmoudgil/aether/include -std=gnu++17 -arch arm64 -o CMakeFiles/Aether.dir/src/assembler.cpp.o -c /Users/kavinmoudgil/aether/src/assembler.cpp",
+  "file": "/Users/kavinmoudgil/aether/src/assembler.cpp",
+  "output": "CMakeFiles/Aether.dir/src/assembler.cpp.o"
+},
+{
+  "directory": "/Users/kavinmoudgil/aether/build",
+  "command": "/usr/bin/c++  -I/Users/kavinmoudgil/aether/include -std=gnu++17 -arch arm64 -o CMakeFiles/Aether.dir/src/linker.cpp.o -c /Users/kavinmoudgil/aether/src/linker.cpp",
+  "file": "/Users/kavinmoudgil/aether/src/linker.cpp",
+  "output": "CMakeFiles/Aether.dir/src/linker.cpp.o"
+},
+{
+  "directory": "/Users/kavinmoudgil/aether/build",
+  "command": "/usr/bin/c++  -I/Users/kavinmoudgil/aether/include -std=gnu++17 -arch arm64 -o CMakeFiles/Aether.dir/src/vm.cpp.o -c /Users/kavinmoudgil/aether/src/vm.cpp",
+  "file": "/Users/kavinmoudgil/aether/src/vm.cpp",
+  "output": "CMakeFiles/Aether.dir/src/vm.cpp.o"
+}
+]

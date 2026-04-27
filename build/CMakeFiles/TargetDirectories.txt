@@ -1,0 +1,3 @@
+/Users/kavinmoudgil/aether/build/CMakeFiles/Aether.dir
+/Users/kavinmoudgil/aether/build/CMakeFiles/edit_cache.dir
+/Users/kavinmoudgil/aether/build/CMakeFiles/rebuild_cache.dir
