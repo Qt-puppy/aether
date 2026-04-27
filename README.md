@@ -1,5 +1,9 @@
 # Aether: Custom ISA Assembler & Runtime Linker
-
+<p align="left">
+  <img src="https://img.shields.io/badge/C%2B%2B17-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" alt="C++" />
+  <img src="https://img.shields.io/badge/Linux_Internals-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
+  <img src="https://img.shields.io/badge/CMake-064F8C?style=for-the-badge&logo=cmake&logoColor=white" alt="CMake" />
+</p>
 Aether is a custom Ahead-of-Time (AOT) assembler and runtime execution engine built entirely in strict C++17 without any external dependencies.
 
 ## Architecture
